@@ -149,11 +149,11 @@ function clearLock_(username) {
 }
 
 function hashPassword_(password, salt) {
-  var bytes = Utilities.newBlob(salt + ':' + password).getBytes();
+  var value = salt + ':' + password;
   for (var i = 0; i < 2000; i++) {
-    bytes = Utilities.computeHmacSha256Signature(bytes, salt + ':' + i);
+    value = Utilities.base64Encode(Utilities.computeHmacSha256Signature(value, salt + ':' + i));
   }
-  return salt + '$' + bytes.map(function (b) { return ((b & 0xff) + 0x100).toString(16).slice(1); }).join('');
+  return salt + '$' + value;
 }
 
 function verifyPassword_(password, stored) {
