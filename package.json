@@ -1,0 +1,17 @@
+{
+  "name": "watan-alhaya",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "متجر وطن الحياة ومنصة فريق المبيعات الميداني",
+  "scripts": {
+    "serve": "python -m http.server 4173",
+    "check": "node -e \"new Function(require('fs').readFileSync('apps-script.gs','utf8'));console.log('apps-script: syntax ok')\" && node --check config.js",
+    "test:unit": "node --test tests/unit/",
+    "test:e2e": "playwright test",
+    "test": "npm run check && npm run test:unit && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

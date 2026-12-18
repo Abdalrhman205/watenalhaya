@@ -1,0 +1,77 @@
+/* ===== Watan Alhaya design tokens ===== */
+:root {
+  /* brand */
+  --navy: #062b4c;
+  --navy-2: #0a4268;
+  --navy-3: #041d35;
+  --leaf: #a4d52d;
+  --leaf-2: #c4e52c;
+  --cyan: #4ac7dd;
+  --blue: #087fbd;
+  --gold: #ffc83d;
+
+  /* surfaces */
+  --ground: #eef7fb;
+  --paper: #f7fbfc;
+  --card: #ffffff;
+  --soft: #f2f8fa;
+  --edge: #d7e8f0;
+  --edge-strong: #b7d3df;
+
+  /* text */
+  --ink: #102b43;
+  --ink-2: #33506a;
+  --muted: #647b8c;
+  --on-dark: #eaf6fb;
+
+  /* status */
+  --ok: #2f7d3e;
+  --ok-bg: #e7f5e8;
+  --warn: #986522;
+  --warn-bg: #fff3dd;
+  --bad: #b9473c;
+  --bad-bg: #fff0ed;
+  --info-bg: #e9f5f9;
+
+  /* type */
+  --type-ar: "Alexandria", "IBM Plex Sans Arabic", Tahoma, sans-serif;
+  --type-en: "DM Sans", Arial, sans-serif;
+  --text-body: 16px;
+  --text-sm: 14px;      /* أصغر حجم للنص */
+  --text-xs: 12px;      /* التعليقات فقط */
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-2xl: clamp(28px, 4vw, 40px);
+  --text-3xl: clamp(34px, 5vw, 56px);
+
+  /* shape */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* space */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  /* elevation */
+  --shadow-sm: 0 6px 16px -10px rgba(6, 43, 76, .35);
+  --shadow-md: 0 18px 40px -22px rgba(6, 43, 76, .35);
+  --shadow-lg: 0 34px 80px -38px rgba(6, 43, 76, .5);
+
+  /* motion */
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --dur: .3s;
+
+  /* layout */
+  --wrap: 1180px;
+  --topbar: 68px;
+  --tap: 44px;
+}
