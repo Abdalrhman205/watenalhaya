@@ -4,7 +4,7 @@
  */
 window.WL_CONFIG = {
   // عنوان تطبيق Apps Script المنشور. اتركه فارغاً قبل النشر.
-  apiUrl: '',
+  apiUrl: 'https://script.google.com/macros/s/AKfycbzlfhoh_1Drhfav6JGsrXEVxdYmR3nRsT1TBYSJmXvFW82CAzMxL_ZuMcIuoWLSl36c/exec',
 
   // للاختبار المحلي فقط: خادم التطوير tools/dev-server.js على نفس منفذ الصفحة.
   devApiUrl: 'http://127.0.0.1:4173/api',
