@@ -646,7 +646,10 @@ function props_() {
 
 function ss_() {
   var id = props_().getProperty('SS_ID');
-  return id ? SpreadsheetApp.openById(id) : SpreadsheetApp.getActiveSpreadsheet();
+  if (id) return SpreadsheetApp.openById(id);
+  var active = SpreadsheetApp.getActiveSpreadsheet();
+  if (!active) throw new Error('SS_ID missing: run setup() first');
+  return active;
 }
 
 function sheet_(name) {
@@ -707,7 +710,11 @@ function updateById_(name, id, values) {
 /* ================= setup ================= */
 
 function setup() {
-  var ss = ss_();
+  var ss = null;
+  var existingId = props_().getProperty('SS_ID');
+  if (existingId) ss = SpreadsheetApp.openById(existingId);
+  if (!ss) ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (!ss) ss = SpreadsheetApp.create('Watan Alhaya Data');
   props_().setProperty('SS_ID', ss.getId());
   Object.keys(CFG.SHEETS).forEach(function (name) { sheet_(name); });
   if (!props_().getProperty('TOKEN_SECRET')) props_().setProperty('TOKEN_SECRET', randomHex_(48));
