@@ -55,24 +55,24 @@ test('بيانات خاطئة تُظهر رسالة ولا تغادر الصفح
   await expect(page).toHaveURL(/login\.html/);
 });
 
-test('المدير يُحوَّل إلى لوحة المدير', async ({ page }) => {
+test('المدير يُحوَّل إلى صفحة حسابه', async ({ page }) => {
   await mockApi(page);
   await stubRolePages(page);
   await page.goto('/login.html');
   await page.fill('#username', 'manager');
   await page.fill('#password', 'secret123');
   await page.click('#loginBtn');
-  await expect(page).toHaveURL(/manager\.html$/);
+  await expect(page).toHaveURL(/account\.html$/);
 });
 
-test('الصيدلية تُحوَّل إلى صفحة طلبات الصيدلية', async ({ page }) => {
+test('الصيدلية تُحوَّل إلى صفحة حسابها', async ({ page }) => {
   await mockApi(page);
   await stubRolePages(page);
   await page.goto('/login.html');
   await page.fill('#username', 'pharmacy');
   await page.fill('#password', 'secret123');
   await page.click('#loginBtn');
-  await expect(page).toHaveURL(/pharmacy-order\.html$/);
+  await expect(page).toHaveURL(/account\.html$/);
 });
 
 test('الدور لا يستطيع فتح صفحة دور آخر عبر next', async ({ page }) => {
@@ -82,7 +82,7 @@ test('الدور لا يستطيع فتح صفحة دور آخر عبر next', a
   await page.fill('#username', 'pharmacy');
   await page.fill('#password', 'secret123');
   await page.click('#loginBtn');
-  await expect(page).toHaveURL(/pharmacy-order\.html$/);
+  await expect(page).toHaveURL(/account\.html$/);
 });
 
 test('القفل بعد المحاولات يُظهر رسالة واضحة', async ({ page }) => {

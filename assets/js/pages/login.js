@@ -12,8 +12,7 @@ function safeNext(session) {
   const clean = next.split('/').pop();
   if (!/^[a-z0-9-]+\.html$/i.test(clean)) return '';
   const home = homeFor(session.role);
-  const allowed = [home, 'index.html'];
-  if (session.role === 'manager') allowed.push('manager.html', 'stock-visit.html', 'pharmacy-order.html');
+  const allowed = [home, 'index.html', 'account.html'];
   return allowed.includes(clean) ? clean : '';
 }
 

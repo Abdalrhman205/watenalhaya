@@ -4,7 +4,7 @@
  */
 window.WL_CONFIG = {
   // عنوان تطبيق Apps Script المنشور. اتركه فارغاً قبل النشر.
-  apiUrl: 'https://script.google.com/macros/s/AKfycbzlfhoh_1Drhfav6JGsrXEVxdYmR3nRsT1TBYSJmXvFW82CAzMxL_ZuMcIuoWLSl36c/exec',
+  apiUrl: 'https://script.google.com/macros/s/AKfycbxH7J5DfHnpeyL5f3kwDy6ixwSwo4NB_O4ihPIvcuE-wSOx2OSCtK4zC_r0Sr1eYRIf/exec',
 
   // للاختبار المحلي فقط: خادم التطوير tools/dev-server.js على نفس منفذ الصفحة.
   devApiUrl: 'http://127.0.0.1:4173/api',
@@ -34,10 +34,11 @@ window.WL_CONFIG = {
   pages: {
     store: 'index.html',
     login: 'login.html',
-    manager: 'manager.html',
-    merch: 'stock-visit.html',
-    sales: 'pharmacy-order.html',
-    pharmacy: 'pharmacy-order.html'
+    // صفحات الأدوار الكاملة تُضاف في المراحل التالية؛ هذه وجهة مؤقتة آمنة.
+    manager: 'account.html',
+    merch: 'account.html',
+    sales: 'account.html',
+    pharmacy: 'account.html'
   },
 
   roles: ['manager', 'merch', 'sales', 'pharmacy'],

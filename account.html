@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#062b4c">
+  <title>حسابي | وطن الحياة</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23062b4c'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='%23a4d52d' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <style>
+    .account-main { width: min(760px, 100% - 32px); margin: clamp(24px, 6vw, 64px) auto; display: grid; gap: 18px; }
+    .account-card { padding: clamp(20px, 4vw, 32px); display: grid; gap: 20px; }
+    .account-card h1 { font-size: var(--text-2xl); color: var(--navy); }
+    .account-card .lead { color: var(--muted); font-size: var(--text-sm); }
+    .account-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .account-grid .field-box { background: var(--soft); border: 1px solid var(--edge); border-radius: var(--r-sm); padding: 12px 14px; }
+    .account-grid small { display: block; color: var(--muted); font-size: var(--text-xs); margin-bottom: 4px; }
+    .account-grid b { font-size: var(--text-sm); color: var(--ink); overflow-wrap: anywhere; }
+    .account-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    @media (max-width: 520px) { .account-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="account.html">
+      <span class="brand-mark" aria-hidden="true">W</span>
+      <span class="brand-name">وطن الحياة<small>WATAN ALHAYA CO</small></span>
+    </a>
+    <button class="btn btn-ghost btn-sm" id="logoutBtn" type="button">خروج</button>
+  </header>
+
+  <main class="account-main">
+    <section class="card account-card" aria-labelledby="accountTitle">
+      <div>
+        <span class="badge" id="roleBadge">—</span>
+        <h1 id="accountTitle">مرحباً، <span id="accountName">—</span></h1>
+        <p class="lead">هذه صفحة حسابك. استخدم بيانات الدخول الخاصة بك للوصول إلى صفحات فريقك.</p>
+      </div>
+
+      <div class="account-grid">
+        <div class="field-box"><small>اسم المستخدم</small><b id="usernameValue">—</b></div>
+        <div class="field-box"><small>الدور</small><b id="roleValue">—</b></div>
+        <div class="field-box"><small>رقم الصيدلية</small><b id="pharmacyValue">—</b></div>
+        <div class="field-box"><small>انتهاء الجلسة</small><b id="expiryValue">—</b></div>
+      </div>
+
+      <div class="account-actions">
+        <button class="btn btn-soft" id="refreshBtn" type="button">تحديث البيانات</button>
+        <button class="btn" id="logoutBtn2" type="button">تسجيل الخروج</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script type="module" src="assets/js/pages/account.js"></script>
+</body>
+</html>
