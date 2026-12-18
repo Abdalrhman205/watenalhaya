@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#062b4c">
+  <title>وطن الحياة | مكمّلات غذائية أصلية في ليبيا</title>
+  <meta name="description" content="متجر وطن الحياة — مكمّلات غذائية من Purelife Nutrition وعلامات عالمية، توصيل داخل ليبيا. اطلب بسهولة عبر الموقع أو واتساب.">
+  <meta property="og:title" content="وطن الحياة | مكمّلات غذائية أصلية">
+  <meta property="og:description" content="تسوّق مجموعة Purelife Nutrition وعلامات عالمية من وطن الحياة، طرابلس.">
+  <meta property="og:locale" content="ar_LY">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23062b4c'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='bold' fill='%23a4d52d' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/store.css">
+</head>
+<body>
+  <header class="topbar store-topbar">
+    <a class="brand" href="index.html" aria-label="وطن الحياة">
+      <span class="brand-mark" aria-hidden="true">W</span>
+      <span class="brand-name">وطن الحياة<small>WATAN ALHAYA CO</small></span>
+    </a>
+    <nav class="store-nav" aria-label="التنقل في المتجر">
+      <a href="#products">المنتجات</a>
+      <a href="#about">من نحن</a>
+      <a href="#how">طريقة الطلب</a>
+      <a href="#contact">تواصل</a>
+      <a class="team-link" href="login.html">دخول الفريق</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="فتح سلة التسوق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 7h12l-1.2 12H7.2L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">وطن الحياة · طرابلس، ليبيا</span>
+          <h1>مكمّلات غذائية أصلية<br>من <em>علامات عالمية</em></h1>
+          <p>وطن الحياة تستورد الأدوية والمعدات الطبية، وتمثّل في السوق الليبي علامات مثل Purelife Nutrition وBP Serum وDoppelherz وSpecto.</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="#products">تسوّق الآن</a>
+            <a class="btn btn-ghost" href="#about">تعرّف علينا</a>
+          </div>
+          <div class="hero-stats">
+            <div><b id="statProducts">30</b><span>منتجاً</span></div>
+            <div><b id="statCategories">6</b><span>فئات</span></div>
+            <div><b>4</b><span>علامات تجارية</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-ring"></span>
+          <div class="hero-pack a"><picture><source srcset="assets/p04-l.webp" type="image/webp"><img src="assets/p04-l.jpg" alt=""></picture></div>
+          <div class="hero-pack b"><picture><source srcset="assets/p08-r.webp" type="image/webp"><img src="assets/p08-r.jpg" alt=""></picture></div>
+          <div class="hero-pack c"><picture><source srcset="assets/p15-r.webp" type="image/webp"><img src="assets/p15-r.jpg" alt=""></picture></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section class="section about" id="about">
+      <div class="section-inner">
+        <div class="about-grid">
+          <div class="about-copy">
+            <span class="kicker">من نحن</span>
+            <h2>شريكك في الرعاية الصحية والتغذية</h2>
+            <p>وطن الحياة شركة ليبية في طرابلس تعمل في استيراد الأدوية والمعدات الطبية، وتمثّل علامات دولية في السوق الليبي.</p>
+            <p>نوفّر مكمّلات غذائية أصلية بأسعار واضحة، ونرافقك في اختيار المناسب منها، مع فريق يمكنه الرد على استفساراتك وتأكيد التوفر والتوصيل.</p>
+            <div class="brand-chips" aria-label="العلامات التي نمثّلها">
+              <span>Purelife Nutrition</span><span>BP Serum</span><span>Doppelherz</span><span>Specto</span>
+            </div>
+          </div>
+          <ul class="about-facts">
+            <li><b>المدينة</b><span>طرابلس، ليبيا</span></li>
+            <li><b>المنتجات</b><span>مكمّلات غذائية وفيتامينات وأعشاب</span></li>
+            <li><b>الطلب</b><span>عبر الموقع أو واتساب، ونؤكد السعر والتوفر قبل الإرسال</span></li>
+            <li><b>أوقات العمل</b><span>للاستفسار: <a href="tel:+218935471850">093 547 1850</a></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- products -->
+    <section class="section" id="products">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="kicker">المنتجات</span>
+            <h2>اختر ما تحتاجه</h2>
+            <p>ابحث بالاسم العربي أو الإنجليزي أو الفائدة، أو اختر فئة.</p>
+          </div>
+          <span class="catalog-count" id="catalogCount"></span>
+        </div>
+
+        <div class="catalog-tools">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input class="input" id="search" type="search" placeholder="ابحث عن منتج أو فائدة…" autocomplete="off">
+          </label>
+          <div class="chips" id="categories" role="tablist" aria-label="فئات المنتجات"></div>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="disclaimer">المنتجات مكمّلات غذائية وليست أدوية، ولا تغني عن استشارة مختص. الأسعار بالدينار الليبي وقد تتغير، ويؤكدها الفريق عند الطلب.</p>
+      </div>
+    </section>
+
+    <!-- how to order -->
+    <section class="section how" id="how">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="kicker">طريقة الطلب</span>
+            <h2>اطلب في أربع خطوات</h2>
+            <p>بدون حساب، وبدون تعقيد. نؤكد لك السعر والتوفر قبل التوصيل.</p>
+          </div>
+        </div>
+        <div class="steps">
+          <article class="step"><b>1</b><h3>اختر المنتجات</h3><p>اضغط «أضف للسلة» على ما تحتاجه، وعدّل الكمية من السلة.</p></article>
+          <article class="step"><b>2</b><h3>أدخل بياناتك</h3><p>الاسم، الهاتف، المدينة، العنوان، وطريقة الدفع.</p></article>
+          <article class="step"><b>3</b><h3>راجع وأرسل</h3><p>يُحفظ الطلب برقم خاص، ثم تؤكده عبر واتساب.</p></article>
+          <article class="step"><b>4</b><h3>نؤكد ونوصّل</h3><p>يتواصل الفريق معك لتأكيد التوفر والسعر والتوصيل.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <span class="kicker">تواصل</span>
+            <h2>نحن قريبون منك</h2>
+            <p>سؤال عن منتج أو طلب أو توفر؟ راسلنا وسنرد عليك.</p>
+          </div>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-link" href="https://wa.me/218935471850" target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5A8 8 0 0 1 8.4 18.7L4 20l1.3-4.3A8 8 0 1 1 20 11.5Z"/><path d="M9 9.5c.5 2.4 2.2 4.1 4.5 4.6"/></svg></span>
+            <span><b>واتساب</b><small>أسرع طريقة للرد</small></span>
+          </a>
+          <a class="contact-link" href="tel:+218935471850">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h3l1.5 4.5-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2L20 14v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg></span>
+            <span><b>093 547 1850</b><small>اتصال أو رسالة</small></span>
+          </a>
+          <a class="contact-link" href="mailto:pbserumlibya@gmail.com">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+            <span><b>pbserumlibya@gmail.com</b><small>للاستفسارات المكتوبة</small></span>
+          </a>
+          <div class="contact-link">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <span><b>طرابلس، ليبيا</b><small>عنوان الشركة</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>وطن الحياة</strong>
+        <div class="footer-links">
+          <a href="#products">المنتجات</a>
+          <a href="login.html">دخول الفريق</a>
+          <a href="https://wa.me/218935471850" target="_blank" rel="noopener">واتساب</a>
+        </div>
+      </div>
+      <small>WATAN ALHAYA CO · طرابلس، ليبيا<br>المعلومات المعروضة عن العبوات من ملصقات الشركات المصنّعة. لا تُعدّ نصيحة طبية.</small>
+    </div>
+  </footer>
+
+  <!-- cart drawer -->
+  <div class="overlay" id="cartOverlay" aria-hidden="true"></div>
+  <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="سلة التسوق">
+    <header class="drawer-head">
+      <h2>سلتك</h2>
+      <button class="icon-btn" id="cartClose" type="button" aria-label="إغلاق السلة">×</button>
+    </header>
+    <div class="drawer-body" id="cartBody"></div>
+    <footer class="drawer-foot">
+      <div class="cart-total"><span>الإجمالي</span><b id="cartTotal">0 د.ل</b></div>
+      <button class="btn btn-lime btn-block" id="checkoutBtn" type="button">إتمام الطلب</button>
+    </footer>
+  </aside>
+
+  <!-- mini cart -->
+  <div class="mini-cart" id="miniCart">
+    <div class="mini-info"><b><span id="miniCount">0</span> في السلة · <span id="miniTotal">0 د.ل</span></b>اضغط لعرض السلة</div>
+    <button class="btn btn-lime" id="miniCheckout" type="button">إتمام الطلب</button>
+  </div>
+
+  <!-- product dialog -->
+  <div class="overlay" id="productOverlay" aria-hidden="true">
+    <article class="dialog product-dialog" role="dialog" aria-modal="true" aria-labelledby="pName">
+      <button class="dialog-close" id="productClose" type="button" aria-label="إغلاق">×</button>
+      <div class="product-dialog-media" id="pMedia"></div>
+      <div class="product-dialog-body">
+        <span class="badge" id="pCategory"></span>
+        <h2 id="pName"></h2>
+        <p class="en" id="pNameEn"></p>
+        <div class="p-facts">
+          <div><small>حجم العبوة</small><b id="pSize">—</b></div>
+          <div><small>السعر</small><b id="pPrice">—</b></div>
+        </div>
+        <div id="pUsageWrap"><h3>طريقة الاستخدام</h3><p id="pUsage"></p></div>
+        <div id="pBenefitsWrap"><h3>الفوائد</h3><ul id="pBenefits"></ul></div>
+        <div class="p-buy">
+          <div class="qty">
+            <button id="qMinus" type="button" aria-label="تقليل الكمية">−</button>
+            <strong id="qValue">1</strong>
+            <button id="qPlus" type="button" aria-label="زيادة الكمية">+</button>
+          </div>
+          <button class="btn btn-lime" id="pAdd" type="button">أضف للسلة</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- checkout -->
+  <div class="overlay" id="checkoutOverlay" aria-hidden="true">
+    <article class="dialog checkout-dialog" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="dialog-close" id="checkoutClose" type="button" aria-label="إغلاق">×</button>
+      <h2 id="checkoutTitle">إتمام الطلب</h2>
+      <div class="checkout-summary" id="checkoutSummary"></div>
+      <form class="checkout-form" id="checkoutForm" novalidate>
+        <label class="field"><span>الاسم الكامل *</span><input class="input" id="buyerName" name="name" autocomplete="name" required></label>
+        <label class="field"><span>رقم الهاتف *</span><input class="input" id="buyerPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09X XXX XXXX أو +218…" required></label>
+        <div class="row2">
+          <label class="field"><span>المدينة / المنطقة *</span><input class="input" id="buyerArea" name="area" autocomplete="address-level2" required></label>
+          <label class="field"><span>طريقة الدفع *</span>
+            <select class="select" id="buyerPayment" name="payment">
+              <option value="نقداً عند الاستلام">نقداً عند الاستلام</option>
+              <option value="تحويل مصرفي">تحويل مصرفي</option>
+            </select>
+          </label>
+        </div>
+        <label class="field"><span>عنوان التوصيل بالتفصيل *</span><input class="input" id="buyerAddress" name="address" autocomplete="street-address" required></label>
+        <label class="field"><span>ملاحظة (اختياري)</span><textarea class="textarea" id="buyerNote" name="note" rows="2" placeholder="أقرب معلم، وقت مناسب للتوصيل…"></textarea></label>
+        <p class="pay-note">في حال اختيار التحويل المصرفي، يرسل لك الفريق بيانات التحويل عبر واتساب بعد تأكيد الطلب.</p>
+        <p class="checkout-error" id="checkoutError" role="alert" aria-live="polite"></p>
+        <button class="btn btn-lime btn-block" id="submitOrder" type="submit">إرسال الطلب</button>
+      </form>
+    </article>
+  </div>
+
+  <!-- confirmation -->
+  <div class="overlay" id="doneOverlay" aria-hidden="true">
+    <article class="dialog done-dialog" role="dialog" aria-modal="true" aria-labelledby="doneTitle">
+      <div class="done-icon" aria-hidden="true">✓</div>
+      <h2 id="doneTitle">تم استلام طلبك</h2>
+      <p>رقم الطلب</p>
+      <strong class="order-number" id="doneNumber">—</strong>
+      <p>الإجمالي: <b id="doneTotal">—</b></p>
+      <p id="doneNote"></p>
+      <a class="btn btn-lime btn-block" id="doneWa" href="#" target="_blank" rel="noopener">أكّد عبر واتساب</a>
+      <button class="btn btn-ghost btn-block" id="doneContinue" type="button">متابعة التسوق</button>
+    </article>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script type="module" src="assets/js/pages/store.js"></script>
+</body>
+</html>

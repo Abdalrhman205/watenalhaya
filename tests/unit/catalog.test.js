@@ -34,6 +34,9 @@ test('كل صورة منتج موجودة على القرص', () => {
   for (const product of catalog) {
     const file = path.join(root, 'assets', product.image + '.jpg');
     assert.ok(fs.existsSync(file), `missing image ${product.image}`);
+    const webp = path.join(root, 'assets', product.image + '.webp');
+    assert.ok(fs.existsSync(webp), `missing webp ${product.image}`);
+    assert.ok(fs.statSync(webp).size <= 120 * 1024, `webp too large ${product.image}`);
   }
 });
 

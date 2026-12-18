@@ -15,6 +15,8 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+body.no-scroll { overflow: hidden; }
+
 h1, h2, h3, h4 { margin: 0; line-height: 1.35; font-weight: 700; }
 p { margin: 0; }
 ul, ol { margin: 0; padding-inline-start: 1.2em; }
