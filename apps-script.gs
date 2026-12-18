@@ -44,6 +44,7 @@ function doPost(e) {
     var result = route_(req);
     return out_(Object.assign({ ok: true }, result));
   } catch (err) {
+    console.error(err && err.stack ? err.stack : err);
     var message = String((err && err.message) || err);
     if (message.indexOf('AUTH:') === 0) return out_({ ok: false, error: 'auth' });
     if (message.indexOf('FORBIDDEN:') === 0) return out_({ ok: false, error: 'forbidden' });
@@ -174,15 +175,15 @@ function tokenExpiry_(role) {
 }
 
 function makeToken_(user, exp) {
-  var payload = b64url_(JSON.stringify({ u: user.username, r: user.role, e: exp || tokenExpiry_(user.role) }));
-  var sig = b64url_(Utilities.computeHmacSha256Signature(payload, secret_()));
+  var payload = b64urlText_(JSON.stringify({ u: user.username, r: user.role, e: exp || tokenExpiry_(user.role) }));
+  var sig = hex_(Utilities.computeHmacSha256Signature(payload, secret_()));
   return payload + '.' + sig;
 }
 
 function verifyToken_(token) {
   var parts = String(token).split('.');
   if (parts.length !== 2) throw new Error('AUTH:');
-  var expected = b64url_(Utilities.computeHmacSha256Signature(parts[0], secret_()));
+  var expected = hex_(Utilities.computeHmacSha256Signature(parts[0], secret_()));
   if (!safeEqual_(parts[1], expected)) throw new Error('AUTH:');
   var payload;
   try {
@@ -854,9 +855,14 @@ function parseList_(value) {
   }
 }
 
-function b64url_(value) {
-  var bytes = typeof value === 'string' ? Utilities.newBlob(value).getBytes() : value;
-  return Utilities.base64EncodeWebSafe(bytes).replace(/=+$/, '');
+function b64urlText_(text) {
+  return Utilities.base64EncodeWebSafe(String(text)).replace(/=+$/, '');
+}
+
+function hex_(bytes) {
+  var out = '';
+  for (var i = 0; i < bytes.length; i++) out += ((bytes[i] & 0xff) + 0x100).toString(16).slice(1);
+  return out;
 }
 
 function randomHex_(bytes) {
