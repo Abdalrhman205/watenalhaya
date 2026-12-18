@@ -1,0 +1,16 @@
+# dependencies / build output
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+
+# secrets and local config
+.env
+.env.*
+!.env.example
+
+# large source material kept outside git
+Watan alhaya PH.pdf
+
+# local duplicate of legacy assets (see legacy/README.md)
+legacy/assets/
