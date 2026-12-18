@@ -14,11 +14,15 @@ export class ApiError extends Error {
 }
 
 export function isConfigured() {
-  return Boolean(cfg().apiUrl);
+  return Boolean(endpoint());
 }
 
 function endpoint() {
-  return cfg().apiUrl || '';
+  const base = cfg().apiUrl || '';
+  if (base) return base;
+  const host = typeof location !== 'undefined' ? location.hostname : '';
+  const local = host === 'localhost' || host === '127.0.0.1' || host === '::1';
+  return local ? (cfg().devApiUrl || '') : '';
 }
 
 /**

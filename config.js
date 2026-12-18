@@ -6,6 +6,9 @@ window.WL_CONFIG = {
   // عنوان تطبيق Apps Script المنشور. اتركه فارغاً قبل النشر.
   apiUrl: '',
 
+  // للاختبار المحلي فقط: خادم التطوير tools/dev-server.js على نفس منفذ الصفحة.
+  devApiUrl: 'http://127.0.0.1:4173/api',
+
   company: {
     name: 'وطن الحياة',
     nameEn: 'Watan Alhaya Co',
